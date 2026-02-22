@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    letter-spacing: 1px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+:root {
+    --azul-claro: #1c8ed4;
+    --violeta: #451dd7;
+}
+
+.nav {
+    width: 100%;
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: linear-gradient(120deg, #a1c4fd 0%, #c2e9fb 100%);
+
+}
+
+.nav-brand{
+    font-size: 40px;
+    text-decoration: none;
+    padding-left: 20px;
+
+}
+
+.nav ul {
+    list-style-type: none;
+    overflow: hidden;
+    padding-right: 20px;
+}
+
+.nav li {
+    display: inline-block;
+}
+
+.nav a {
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(80, 81, 83);
+    display: block;
+    text-align: center;
+    padding: 13px 20px;
+}
+
+.nav-list:hover a {
+    text-decoration: none;
+    color: black;
+    background-image: linear-gradient(120deg, #055ae1 0%, #35a4d7 100%);
+}
+
+.banner {
+    height: 80vh;
+    background-image: linear-gradient(rgba(0 0 0 / 20%), rgba(0 0 0 / 20%)), url("https://vallenevado.cron.cl/wp-content/uploads/2024/01/Hero.webp");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.banner-overlay {
+    background-color: rgba(0, 0, 0, 0.10);
+    height: 100%;
+    color: rgb(216, 218, 221);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.banner h1 {
+    font-size: 40px;
+}
+
+.banner h2 {
+    font-size: 20px;
+}
+
+.banner p {
+    margin: 15px 0;
+    padding: 0px 200px;
+    font-size: 15px;
+}
+
+.btn {
+    background-color: var(--azul-claro);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-image: linear-gradient(120deg, #055ae1 0%, #35a4d7 100%);
+}
+
+.voltar {
+    background-color: var(--azul-claro);
+    color: white;
+    padding: 10px 10px;
+    margin: 10px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    display: inline-block;
+}
+
+.voltar:hover {
+    background-image: linear-gradient(120deg, #0e06ea 0%, #026593 100%);
+}
+
+
+.section {
+    padding: 60px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.section-alt {
+    background-color: rgb(106, 140, 209);
+}
+
+.section h2 {
+    text-align: center;
+    color: var(--violeta);
+    margin-bottom: 30px;
+}
+
+.content {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.content img {
+    width: 40%;
+    border-radius: 10px;
+}
+
+.content ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.footer {
+    text-align: center;
+    margin-bottom: 0px 20px;
+    padding: 30px 10px;
+    background-image: linear-gradient(120deg, #a1c4fd 0%, #c2e9fb 100%);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.lista {
+    background-color: var(--azul-claro);
+    text-align: center;
+    width: 250px;
+    margin: 25px;
+    padding: 60px 30px;
+    list-style-type: none;
+    font-size: 20px;
+}
+
+.lista:hover {
+    box-shadow: 10px 10px;
+}
